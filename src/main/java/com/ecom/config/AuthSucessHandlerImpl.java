@@ -31,7 +31,6 @@ public class AuthSucessHandlerImpl implements AuthenticationSuccessHandler {
 		}else {
 			response.sendRedirect("/");
 		}
-		
 	}
 
 }
